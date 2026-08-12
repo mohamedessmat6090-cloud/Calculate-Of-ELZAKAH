@@ -1,7 +1,7 @@
 let store=prompt("انت محوش كام ");
 console.log("انا محوش:"+store);
 
-let modteladkhar=prompt("اكتب هنا مدة الادخار")
+let modteladkhar=prompt("اكتب هنا مدة الادخار بالايام بعد اذنك")
 
 let year=365;
 
